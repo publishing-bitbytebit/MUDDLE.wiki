@@ -10,6 +10,6 @@ Editor-in-Chief of MUDDLE
 
 All participants who begin MUDDLING in the fall of 2018 will be considered for publication in the MAY 2019 issue.
 
-**November 10th, 2018 - DHCS COLLOQUIUM MORNING WORKSHOP**
+**November 10th, 2018 - DHCS COLLOQUIUM MORNING WORKSHOP: 10:00-11:00 AM**
 
 Come out and hear us fangirl over MUDDLE at the 2018 DHCS Colloquium during our morning workshop: "MUDDLE with Me: Celebrating the Mess Before the Magic." Check out the conference program here: [http://ctsdh.org/dhcs2018/](http://ctsdh.org/dhcs2018/)
