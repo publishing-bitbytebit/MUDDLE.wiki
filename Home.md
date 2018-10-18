@@ -12,4 +12,4 @@ All participants who begin MUDDLING in the fall of 2018 will be considered for p
 
 **November 10th, 2018: 10:00-11:00 AM - DHCS COLLOQUIUM MORNING WORKSHOP**
 
-Come out and hear us fangirl over MUDDLE at the 2018 DHCS Colloquium during our morning workshop: "MUDDLE with Me: Celebrating the Mess Before the Magic." Check out the conference program here: [http://ctsdh.org/dhcs2018/](http://ctsdh.org/dhcs2018/)
+Come out and hear us talk about MUDDLE at the 2018 DHCS Colloquium during our morning workshop: "MUDDLE with Me: Celebrating the Mess Before the Magic." Check out the conference program here: [http://ctsdh.org/dhcs2018/](http://ctsdh.org/dhcs2018/)
