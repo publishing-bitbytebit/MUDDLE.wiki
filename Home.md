@@ -1,1 +1,15 @@
 Welcome to the MUDDLE wiki!
+First, we want to thank you for you interest in the MUDDLE project! MUDDLE's mission is to celebrate the messiness of composition by bringing the many versions and iterations before the final to light. When I started my master's program at Loyola University Chicago I knew my relationship with technology was going to change from that of a naive, small town, undergraduate English major that had never written a single line of code, and I was fortunate that in studying Digital Humanities my exposure to the deeply technological was increased gradually, usually in a classroom setting. I couldn't help but think that, despite all our efforts to make our digital resources accessible and visible to broader audiences, so many particularly creative and humanities minded individuals are not communicating with their computers to the highest degree possible. From a textual studies perspective, this seriously complicates the transmission history of a digitally created work because, while your computer has the ability to track all of your files, many individuals are not composing creative works at that level of collaboration with their device yet, as manuscripts become increasingly outdated technologies, we turn to our computing devices to compose our work. The MUDDLE project strives to increase humanities participation with existing version-control software utilized by Git and GitHub to put the power of developers in the hands of artists. By following the workflow we've established, you can begin MUDDLING with full assurance that your versions will never be lost and the arc of change can always be revisited.
+
+Sincerely, Taylor
+
+Editor-in-Chief of MUDDLE
+
+MUDDLE TIMELINE
+November 2nd, 2018 - MUDDLE CALL FOR PLAY
+
+All participants who begin MUDDLING in the fall of 2018 will be considered for publication in the MAY 2019 issue.
+
+November 10th, 2018 - DHCS COLLOQUIUM MORNING WORKSHOP
+
+Come out and hear us fangirl over MUDDLE at the 2018 DHCS Colloquium during our morning workshop: "MUDDLE with Me: Celebrating the Mess Before the Magic." Check out the conference program here: http://ctsdh.org/dhcs2018/
