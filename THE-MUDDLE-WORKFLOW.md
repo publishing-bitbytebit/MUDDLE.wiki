@@ -9,3 +9,7 @@
 9. Get invitation to muddle in group sandbox --- pull request gets accepted by Muddle_mag editors
 10. Sync Local Machine and Forked MUDDLE repo with Main MUDDLE repo by pulling upstream and then pushing from local machine to Forked Muddle repo
 
+
+
+[Workflow Images](https://github.com/taylorcate/MUDDLE/tree/master/PromotionalMaterials/WorkFlow_screenshots) to be added to this workflow ASAP!
+
