@@ -1,4 +1,4 @@
-1. Create GitHub Account
+![testing](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow_screenshots/MuddleRepo.png)1. Create GitHub Account
 2. Download Git on Local Machine
 3. Fork MUDDLE repo on GitHub
 4. Clone Forked MUDDLE repo to Local Machine
