@@ -3,7 +3,7 @@
 3. Fork MUDDLE repo on GitHub
 4. Clone Forked MUDDLE repo to Local Machine
 5. Create upstream to MUDDLE repo on Local Machine
-6. Save work to Sandbox (using [house naming conventions]())
+6. Save work to Sandbox (using [house file naming conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md))
 7. Add and Commit changes via Command Line / Git Bash (be sure to pull from upstream first)
 8. Create a pull request on GitHub from Forked MUDDLE repo to primary MUDDLE repo
 9. Get invitation to muddle in group sandbox --- pull request gets accepted by Muddle_mag editors
