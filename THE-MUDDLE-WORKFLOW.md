@@ -79,6 +79,6 @@ Then, enter **$ git push**.
 ![A screenshot of a user syncing repos from their Git Bash Terminal. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/syncUp.png) 
 
 
-Congratulations, you are now an official MUDDLER. 
+_**Congratulations! You are now officially a MUDDLER.**_ 
 
 
