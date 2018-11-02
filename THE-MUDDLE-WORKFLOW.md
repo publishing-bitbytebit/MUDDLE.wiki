@@ -38,10 +38,10 @@ Now we are going to go over adding and committing files from your local computer
 ![A screenshot of adding and committing files in git bash.](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/addingArt.png) 
 
 **Step Seven: Add and Commit changes via Command Line / Git Bash**  
-> _WARNING! Always be sure to "pull" both from your remote (or "online") FORKED repo and upstream before you "add" or "commit" changes in your local directory. Why is this important? When you enter the command **$ git pull**, you make sure your cloned MUDDLE repo, on your local machine, takes in all the changes other users made to the their cloned MUDDLE repos (that have been accepted into the group sandbox by MUDDLE editors) while you were working on your projects. By pulling before you commit, you prevent what is known as a "merge conflict." More info on "merge conflicts" can be found on our Troubleshooting page (link coming soon)._
+> _WARNING! Always be sure to "pull" both from your remote (or "online") FORKED repo and upstream before you "add" or "commit" changes in your local directory. Why is this important? When you enter the following commands, you make sure your cloned MUDDLE repo, on your computer, takes in all the changes other users made to the their cloned MUDDLE repos (that have been accepted into the group sandbox by MUDDLE editors) while you were working on your projects as well as any change you might have made directly to your FORKED repo using GitHub's online interface. By pulling before you commit, you prevent what is known as a "merge conflict." More info on "merge conflicts" can be found on our Troubleshooting page (link coming soon)._
   
 Enter these command in your terminal:  
-> To pull any changes you made online in your FORKED repo:
+> To pull any changes you made online in your FORKED repo:  
 > **$ git pull**  
 > Then, to pull any changes accepted into the main (upstream) MUDDLE repo:    
 > **$ git pull upstream master**
