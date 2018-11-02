@@ -1,5 +1,9 @@
-![testing](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow_screenshots/MuddleRepo.png)1. Create GitHub Account
-2. Download Git on Local Machine
+**Step One: Create a GitHub Account**  
+Before you can start MUDDLING, you'll need to create a GitHub Account. If you've never worked with Git or GitHub before, here's a great video to help get you started: [Get Going with Git](https://git-scm.com/video/get-going)  
+
+**Step Two: Download Git on your Local Machine**  
+Once you've created your GitHub Account, you will need to download Git on your local device. This is how you will tell your computer to track the files you share between your computer, the MUDDLE Sandbox, and the master MUDDLE repository. To download Git on your device, follow this link and select your operating system (i.e. Windows, Mac OS X, or Linux/Unix): [Git Downloads](https://git-scm.com/downloads)  
+
 3. Fork MUDDLE repo on GitHub
 4. Clone Forked MUDDLE repo to Local Machine
 5. Create upstream to MUDDLE repo on Local Machine
