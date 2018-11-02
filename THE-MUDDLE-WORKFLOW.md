@@ -33,7 +33,7 @@ For now, enter these commands in your terminal:
 ![A screenshot showing the commands needed to create MUDDLE upstream.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow_screenshots/setupUpstream.png)  
 Once you've created your upstream, check your status by entering the command, **$ git status**. You should see a message that says "Your branch is up to date with 'origin/master'." This is how you'll know you're ready to begin saving work to your local directory. 
 
-**Step Six: Save work to Sandbox using [House File Naming Conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md)**  
+**Step Six: Save Work to Sandbox using [House File Naming Conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md)**  
 Now we are going to go over adding and committing files from your local branch to your public MUDDLE repo. First, you will need to open your MUDDLE folder and create a "Sandbox" folder. Then, add an author/artist folder following the [House File Naming Conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md). For each work (i.e. poem, graphic, etc.) you will create a new folder within that larger author/artist directory. Once you've moved all your files into the appropriate folders, you must "add" and "commit" them at the command line in order for your changes in your local branch to take effect in the public repository. 
 
 ![A screenshot of adding and committing files in git bash.](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/addingArt.png) 
@@ -52,9 +52,24 @@ Once you see that message, all you have to do is enter **$ git push** and your c
 
 ![A screenshot showing how a user would commit then push their changes to the cloud repo from their local branch. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/commitToArt.png)
 
+You will see the items you added appear in the "Sandbox" folder in your Forked MUDDLE repo on GitHub. 
 
-8. Create a pull request on GitHub from Forked MUDDLE repo to primary MUDDLE repo
-9. Get invitation to muddle in group sandbox --- pull request gets accepted by Muddle_mag editors
+![A screenshot of files added to master MUDDLE repo via command line. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/committedArt.png)
+
+**Step Eight: Create a pull request on GitHub from Forked MUDDLE repo to master MUDDLE repo**  
+Next, you will merge your changes with the master MUDDLE repo by selecting "New pull request." If you you see a message that says "Able to merge," select "Create pull request."  
+  
+![A screenshot of a sample Pull Request on GitHub. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/theDetails_pullRequest.png)  
+
+Once we see you've made a "pull request" we will accept it and merge the branches.   
+![A screenshot of an editor merging pull requests from MUDDLERS.](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/weInviteYouToPlay.png)
+
+**Step Nine: Pull Upstream**  
+We're almost there! Next, "cd" to your MUDDLE folder and "pull" changes from the master MUDDLE repo into your local branch using the command **$ git pull**. In your Git terminal, you'll see a breakdown of what changed since you last pulled.
+  
+![A screenshot of pulling changes into local directory. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/pullUpstream.png)  
+
+
 10. Sync Local Machine and Forked MUDDLE repo with Main MUDDLE repo by pulling upstream and then pushing from local machine to Forked Muddle repo
 
 
