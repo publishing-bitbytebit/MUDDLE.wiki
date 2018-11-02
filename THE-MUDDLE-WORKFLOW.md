@@ -11,7 +11,7 @@ Next, you will need to Fork the master MUDDLE repository. The option to Fork is 
 Once you've forked your copy of the master MUDDLE repository, you will see it listed among the others in "Your Repositories" on GitHub. 
 
 **Step Four: Clone Forked MUDDLE repo to Local Machine**  
-Next, you will need to clone your forked MUDDLE repo to your local device. To do this, select "Clone or download" (in green) from the options located just above the repo files, then copy the offered URL. Now, it is very important to know where you are in your local directories before you clone a cloud repository onto your computer. Once you have your command line open, you will need to select the directory/folder you wish to clone the MUDDLE repository to. A good way to set this up is to create a new folder on your Desktop specifically for your cloned GitHub Repositories, then create subsequent folders within that folder for each repository you clone, and so on. To move between folders at the command line, you will use the command "cd" and type the name of the folder you wish to clone to. We recommend creating a MUDDLE folder and cloning the repository there.  
+Next, you will need to clone your forked MUDDLE repo to your local device. To do this, select "Clone or download" (in green) from the options located just above the repo files, then copy the offered URL. Now, it is very important to know where you are in your local directories before you clone a cloud repository onto your computer. Once you have your command line open, you will need to select the directory/folder you wish to clone the MUDDLE repository to. A good way to set this up is to create a new folder on your Desktop specifically for your cloned GitHub Repositories, then create subsequent folders within that folder for each repository you clone, and so on. To move between folders at the command line, you will use the command "cd" and type the name of the folder you wish to clone to (for example **$ cd Desktop/GIT_REPOS/MUDDLE**). We recommend creating a MUDDLE folder and cloning the repository there.  
 **To clone, use this command and paste the URL you copied between the square brackets:  
 $ git clone [URL]**  
 
@@ -19,9 +19,27 @@ Once you do this, you will see that that a copy of all the existing files from y
 
 ![A screenshot of the process to clone the master MUDDLE repository to your local device.](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/MuddleRepo.png)   
 
-5. Create upstream to MUDDLE repo on Local Machine
-6. Save work to Sandbox (using [house file naming conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md))
-7. Add and Commit changes via Command Line / Git Bash (be sure to pull from upstream first)
+**Step Five: Create upstream to MUDDLE repo on Local Machine**  
+Ok, now that you cloned your MUDDLE repo at the command line, it's time to create the upstream from which the MUDDLE community's changes and version history derives. Every time you want to commit changes to your files on your local branch, you will need to pull in the changes from the MUDDLE Upstream; we'll discuss this in more detail later. For now, enter these commands in your terminal:  
+**$ git remote add upstream https://github.com/taylorcate/MUDDLE.git**  
+then  
+**$ git remote**  
+**origin**  
+**upstream**    
+and finally,  
+**$ git remote -v**
+
+![A screenshot showing the commands needed to create MUDDLE upstream.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow_screenshots/setupUpstream.png)  
+Once you've created your upstream, check your status by entering the command, **$ git status**. You should see a message that says "Your branch is up to date with 'origin/master'." This is how you'll know you're ready to begin saving work to your local directory. 
+
+**Step Six: Save work to Sandbox using [House File Naming Conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md)**  
+Now we are going to go over adding and committing files from your local branch to your public MUDDLE repo. First, you will need to open your MUDDLE folder and create a "Sandbox" folder. Then, add an author/artist folder following the [House File Naming Conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md). For each work (i.e. poem, graphic, etc.) you will create a new folder within that larger author/artist directory. Once you've moved all your files into the appropriate folders, you must "add" and "commit" them at the command line in order for your changes in your local branch to take effect in the public repository. 
+
+![A screenshot of adding and committing files in git bash.](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/addingArt.png) 
+
+**Step 7: Add and Commit changes via Command Line / Git Bash**  
+_WARNING! Always be sure to "pull" before you "add" or "commit" changes in your local directory. Why is this important? When you enter the command **$ git pull**, you make sure your cloned MUDDLE repo takes in all the changes other users made to the their cloned MUDDLE repos while you were working on your projects. By pulling before you commit, you prevent what is known as a "merge conflict." More info on "merge conflicts" can be found on our Troubleshooting page._  
+Ok, now that you've "pulled" you can "add" and "commit" your changes. At the command line, enter $ git add -M
 8. Create a pull request on GitHub from Forked MUDDLE repo to primary MUDDLE repo
 9. Get invitation to muddle in group sandbox --- pull request gets accepted by Muddle_mag editors
 10. Sync Local Machine and Forked MUDDLE repo with Main MUDDLE repo by pulling upstream and then pushing from local machine to Forked Muddle repo
