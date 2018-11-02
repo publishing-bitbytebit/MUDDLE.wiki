@@ -15,7 +15,7 @@ Next, you will need to clone your forked MUDDLE repo to your local device. To do
 
   Once you clone the forked MUDDLE repo, a new MUDDLE folder will appear in your _GIT_REPOS_ or _GitHub_ directory. 
 
-> **To clone, use this command and paste the URL you copied between the square brackets:  
+> **To clone, use this command and paste the URL you copied in place of "[URL]":  
 > $ git clone [URL]**  
 
 Once you do this, you will see that that a copy of all the existing files from your forked MUDDLE repo are now listed in your local directory.  
