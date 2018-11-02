@@ -69,10 +69,16 @@ We're almost there! Next, "cd" to your MUDDLE folder and "pull" changes from the
   
 ![A screenshot of pulling changes into local directory. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/pullUpstream.png)  
 
+**Step Ten: Sync Up the Repos**  
+At the command line, (make sure you're still in your MUDDLE folder) enter **$ git pull upstream master**. Next, check your status—you should receive a message that says,
 
-10. Sync Local Machine and Forked MUDDLE repo with Main MUDDLE repo by pulling upstream and then pushing from local machine to Forked Muddle repo
+> **Your branch is ahead of 'origin/master' by # commits**
+
+Then, enter **$ git push**.  
+  
+![A screenshot of a user syncing repos from their Git Bash Terminal. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/syncUp.png) 
 
 
+Congratulations, you are now an official MUDDLER. 
 
-[Workflow Images](https://github.com/taylorcate/MUDDLE/tree/master/PromotionalMaterials/WorkFlow_screenshots) to be added to this workflow ASAP!
 
