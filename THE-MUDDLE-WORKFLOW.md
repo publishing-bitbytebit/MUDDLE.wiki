@@ -32,7 +32,7 @@ For now, enter these commands in your terminal:
 > **$ git remote -v**
 
 ![A screenshot showing the commands needed to create MUDDLE upstream.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow_screenshots/setupUpstream.png)  
-Once you've created your upstream, check your status by entering the command, **$ git status**. You should see a message that says "Your branch is up to date with 'origin/master'." This is how you'll know you're ready to begin saving work to your local directory. 
+Once you've created your upstream, check your status by entering the command, **$ git status**. You should see a message that says **"Your branch is up to date with 'origin/master'"**. This is how you'll know you're ready to begin saving work to your local directory. 
 
 **Step Six: Save Work to Sandbox using [House File Naming Conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md)**  
 Now we are going to go over adding and committing files from your local branch to your public MUDDLE repo. First, you will need to open your MUDDLE folder and create a "Sandbox" folder. Then, add an author/artist folder following the [House File Naming Conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md). For each work (i.e. poem, graphic, etc.) you will create a new folder within that larger author/artist directory. Once you've moved all your files into the appropriate folders, you must "add" and "commit" them at the command line in order for your changes in your local branch to take effect in the public repository. 
