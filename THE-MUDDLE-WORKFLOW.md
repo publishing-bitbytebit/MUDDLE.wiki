@@ -24,14 +24,12 @@ Once you do this, you will see that that a copy of all the existing files from y
 Ok, now that you cloned your MUDDLE repo at the command line, it's time to create the upstream from which the MUDDLE community's changes and version history derives. Every time you want to commit changes to your files on your local branch, you will need to pull in the changes from the MUDDLE Upstream; we'll discuss this in more detail later. 
 For now, enter these commands in your terminal:  
 > **$ git remote add upstream https://github.com/taylorcate/MUDDLE.git**  
-> then  
+> then to verify you have correctly set the URL for upstream  
 > **$ git remote**  
-> **origin**  
-> **upstream**    
-> and finally,  
+> OR  
 > **$ git remote -v**
 
-![A screenshot showing the commands needed to create MUDDLE upstream.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow_screenshots/setupUpstream.png)  
+![A screenshot showing the commands needed to create and view MUDDLE upstream.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow_screenshots/setupUpstream.png)  
 Once you've created your upstream, check your status by entering the command, **$ git status**. You should see a message that says **"Your branch is up to date with 'origin/master'"**. This is how you'll know you're ready to begin saving work to your local directory. 
 
 **Step Six: Save Work to Sandbox using [House File Naming Conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md)**  
