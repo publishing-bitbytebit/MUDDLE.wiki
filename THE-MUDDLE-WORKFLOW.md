@@ -1,4 +1,4 @@
-> ![A black and white drawing of mountains with a path leading away or towards the mountains pending on perspective.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/mountainPath.jpg)
+![A black and white drawing of mountains with a path leading away or towards the mountains pending on perspective.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/mountainPath.jpg)
 
 > Many paths lead from the foot of the mountain, but at the peak we all gaze at the single bright moon — _Ikkyu_  
 
