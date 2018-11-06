@@ -5,7 +5,7 @@ Sincerely, Taylor
 
 ## MUDDLE TIMELINE  
 
-**November 2nd, 2018 - [MUDDLE CALL FOR PLAY](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/CFP_MM_10-25.png)**
+**November 2nd, 2018 - [MUDDLE CALL FOR PLAY](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/CFP_MM_11-02.png)**
 
 All participants who begin MUDDLING in the fall of 2018 will be considered for publication in the MAY 2019 issue.
 
