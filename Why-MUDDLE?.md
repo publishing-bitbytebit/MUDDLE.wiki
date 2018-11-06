@@ -1,2 +1,2 @@
 # Our "Techtual" Condition
-[To be populated soon]
+[To be populated soon.]
