@@ -11,7 +11,7 @@ One of our primary goals, as editors, is to get MUDDLERS into the sandbox: creat
 
 ## _Share your experience with [the][our] neighborhood._  
 
-### Pin to the [:pushpin: NeighBBoard :pushpin:](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox/neighBBoard):  
+### :round_pushpin: Pin to the [NeighBBoard :pushpin:](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox/neighBBoard):  
 Inside of [the sandbox](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox) the best neighbors share their journeys of sandy stories and art supplies.  
   
 ### :inbox_tray: Pass Notes :outbox_tray:  : 
