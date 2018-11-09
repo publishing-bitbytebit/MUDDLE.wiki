@@ -74,7 +74,7 @@ consuming `sno-balls`[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/mas
 _**That's the backyard I wanna be in.**_  
   
 Where data points to nature and she nurtures our pathways with the creations of each other.  
-`[Iterations]` `Spilt coffee`[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains but spilled milk spoils.  
+`[Iterations]` Spilt coffee[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains but spilled milk spoils.  
 Embracing the spots on this tablecloth means making mistakes but seeing the [happy accidents](https://en.wikipedia.org/wiki/Bob_Ross) as lessons grounded `[beans]` in evidence  
 past and present.   
 Mother nature knows the trick to redding up any mess  
