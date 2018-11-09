@@ -79,7 +79,7 @@ past and present.
 Mother nature knows the trick to redding up any mess  
 `[Pittsburghese - to redd up is to tidy up]`. 
 
-# IN CONCLUSION < _**that's a terrible way to end a paper**_, `[good thing this is a poem.]`
+# IN CONCLUSION < _**that's a terrible way to end a paper**_ `[good thing this is a poem.]`
 
 When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`.  
 
