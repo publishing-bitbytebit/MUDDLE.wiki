@@ -1,5 +1,5 @@
 # Go to the backyard and play!
-One of our primary goals, as editors, is to get MUDDLERS into the sandbox: creating and collaborating. We believe that having many paths to the sandbox fosters a neighborly workspace that does not hinder the creative process but instead offers a greater chance of finding a workflow and network of neighbors that aligns with each MUDDLERS' unique playtime experience.  
+One of our primary goals, as editors, is to get MUDDLErs into the sandbox: creating and collaborating. We believe that having many paths to the sandbox fosters a neighborly workspace that does not hinder the creative process but instead offers a greater chance of finding a workflow and network of neighbors that aligns with each MUDDLErs' unique playtime experience.  
   
 ## _Choose your path._
 
