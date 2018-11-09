@@ -9,7 +9,7 @@ Creating and collaborating is our primary goal in the MUDDLE Backyard. To do thi
 
 ### Path Three: MUDDLE from GitHub Desktop [:computer:](https://help.github.com/desktop/guides/)  
   
-  
+![The MUDDLE collage. Featuring art and poetry by Rebecca Parker and illustrations by Taylor Brown](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/CallForPlay/DHCS_MwMPoster1.png)  
   
 ## _Share your experience with [the][our] neighborhood._  
 
