@@ -63,8 +63,7 @@ but only if you look away when they go to slice.
 
 Tuning in we see the destruction `[production]` of a tsunami.  
 NATURE self-corrects and therefore cannot be blamed `[shamed]` for her revisions.   
-Have we ever cared to consider her process whilst watching with critical eyes not of analysis but of judgement?  
-Shouldn't we learn from past processes?  
+Have we ever cared to consider her process whilst watching with critical eyes not of analysis but of judgement? Shouldn't we learn from past processes?  
   
 Leaves at the door, on tiled floors and found amongst the jackets and the shoes, are summertime footprints in the sand and snowy boot so[u]l[e]s found the morning after a [silent night](https://en.wikipedia.org/wiki/Silent_Night).  
 Evidence of witnesses, not each singularly, but as a collective.  
@@ -74,11 +73,11 @@ consuming `sno-balls`[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/mas
 _**That's the backyard I wanna be in.**_  
   
 Where data points to nature and she nurtures our pathways with the creations of each other.  
-`[Iterations]`  
-`Spilt coffee`[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains but spilled milk spoils.  
+`[Iterations]` `Spilt coffee`[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains but spilled milk spoils.  
 Embracing the spots on this tablecloth means making mistakes but seeing the [happy accidents](https://en.wikipedia.org/wiki/Bob_Ross) as lessons grounded `[beans]` in evidence  
 past and present.   
-Mother nature knows the trick to redding up any mess `[Pittsburghese - to redd up is to tidy up]`. 
+Mother nature knows the trick to redding up any mess  
+`[Pittsburghese - to redd up is to tidy up]`. 
 
 # IN CONCLUSION _**that's a terrible way to end a paper**_, `[good thing this is a poem.]`
 
