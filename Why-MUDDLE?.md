@@ -48,13 +48,13 @@ Nature has better form `cite: Tay`:mega:.
 
 # < Section Title >  Poster Printing: Polluted Pains
 
-She t[aps][ypes] her digits on the cash register in a room labeled lab when I'm suddenly made aware of the money that runs through institutional streams. 
+She t[aps][ypes] her digits on the cash register in a room labeled lab and we're suddenly made aware of the money that runs through institutional streams. 
 
 No matter the banks, when upstream is muddled with pollution we know not to drink the water, but who will question the SOURCE and read the warnings to those too young, too poor, or too weak? 
 
 Why do paper jams and [hanging chads](https://en.wikipedia.org/wiki/Chad_(paper)) fight our input - introducing errors?  Faults in our technology - no matter the medium - broken branches or fallen trees. We're so quick to blame the storm.
 
-A game of [monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) clear as day - when the [greenbacks](https://en.wikipedia.org/wiki/Greenback_Party) hit the bank,  
+A game of [monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) clear as day - when the [greenbacks](https://en.wikipedia.org/wiki/Greenback_Party) hit the bank[s],  
 we're off to the cutting board.
 [:scissors:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/PosterCutting.jpg)
 
