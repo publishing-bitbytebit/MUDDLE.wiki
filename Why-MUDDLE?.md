@@ -46,6 +46,6 @@ Leaves at the door, on tiled floors and found amongst the jackets and the shoes,
 
 # IN CONCLUSION: _**that's a terrible way to end a paper**_, `[good thing this is a poem.]`
 
-When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`. REAL-LIFE Mister `[Miss] [Parker]` Rogers [Park][Neighborhood] and _**[Tay]**_Bob _**Brown**_[Ross]. 
+When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`. REAL-LIFE _**[Miss]**_ Mister _**[Parker]**_ Rogers [Park][Neighborhood] and `[Tay]` Bob `[Brown]` Ross. 
 Thank you!
 
