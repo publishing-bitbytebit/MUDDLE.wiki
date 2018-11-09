@@ -1,4 +1,4 @@
-# Section Title: Connecting Threads.
+# Section Title > Connecting Threads.
 Waiting for a web of these [knowledge sites](), sticky spots.
 It makes one w[a][o]nder; Where did the spiders go? `cite: LeTriec[s]e`[:scroll:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Gmail%20-%20Fwd_%20For%20the%20Muddle.pdf)
 Certainly never staying just where they (grow) `[correct to grew]`. 
@@ -26,7 +26,7 @@ And [R[hy][i]mes of ancient mariners](https://www.poetryfoundation.org/poems/439
 
 [Spiders clinging to waterspouts spark bouts of silliness](https://www.youtube.com/watch?v=w_lCi8U49mY) for good reason. Nature has better form `cite: Tay`:mega:.
 
-# Section Title: Poster Printing: Polluted Pains
+# Section Title >  Poster Printing: Polluted Pains
 
 She t[aps][ypes] her digits on the cash register in a room labeled lab when I'm suddenly made aware of the money that runs through institutional streams. 
 
@@ -44,7 +44,7 @@ Tuning in we see the destruction `[production]` of a tsunami. NATURE self-correc
 Leaves at the door, on tiled floors and found amongst the jackets and the shoes, are summertime footprints in the sand and snowy boot so[u]l[e]s found the morning after a [silent night](https://en.wikipedia.org/wiki/Silent_Night). Evidence of witnesses, not each singularly, but as a collective. Not just the faces but the eyes, and hands, mouths, and ears consuming `sno-balls`[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png) and rays of sunshine. That's the backyard I wanna be in. Where data points to nature and she nurtures our pathways with the creations of each other. `[Iterations]`
 `Spilt coffee`[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains but spilt milk spoils. Embracing the spots on this tablecloth means making mistakes but seeing the [happy accidents](https://en.wikipedia.org/wiki/Bob_Ross) as lessons grounded `[beans]` in evidence past and present. Mother nature knows the trick to redding up any mess `[Pittsburghese - to redd up is to tidy up]`. 
 
-# IN CONCLUSION: _**that's a terrible way to end a paper**_, `[good thing this is a poem.]`
+# IN CONCLUSION _**that's a terrible way to end a paper**_, `[good thing this is a poem.]`
 
 When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`. REAL-LIFE _**[Miss]**_ Mister _**[Parker]**_ Rogers [Park][Neighborhood] and `[Tay]` Bob `[Brown]` Ross. 
 Thank you!
