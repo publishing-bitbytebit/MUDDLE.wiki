@@ -41,11 +41,11 @@ Data leaves a [trail of tears](https://en.wikipedia.org/wiki/Trail_of_Tears) and
 
 Tuning in we see the destruction `[production]` of a tsunami. NATURE self corrects and therefore cannot be blamed `[shamed]` for her revisions. Have we ever cared to consider her process whilst watching with critical eyes not of analysis but of judgement? Shouldn't we learn from past processes?
 
-Leaves at the door, on tiled floors and found amongst the jackets and the shoes, are summertime footprints in the sand and snowy boot so[u]l[e]s found the morning after a silent night. Evidence of witnesses, not each singularly, but as a collective. Not just the faces but the eyes, and hands, mouths, and ears consuming sno-balls and rays of sunshine. That's the backyard I wanna be in. Where data points to nature and she nurtures our pathways with the creations of eachother. 
-Spilt coffee stains but spilt milk spoils. Embracing the spots on this table cloth means making mistakes but seeing the happy accidents as lessons grounded [beans] in evidence past and present. Mother nature knows the trick to redding up any mess `[Pittsburghese - to redd up is to tidy up]`. 
+Leaves at the door, on tiled floors and found amongst the jackets and the shoes, are summertime footprints in the sand and snowy boot so[u]l[e]s found the morning after a [silent night](https://en.wikipedia.org/wiki/Silent_Night). Evidence of witnesses, not each singularly, but as a collective. Not just the faces but the eyes, and hands, mouths, and ears consuming `sno-balls`[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png) and rays of sunshine. That's the backyard I wanna be in. Where data points to nature and she nurtures our pathways with the creations of eachother. `[Iterations]`
+`Spilt coffee`[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains but spilt milk spoils. Embracing the spots on this table cloth means making mistakes but seeing the [happy accidents](https://en.wikipedia.org/wiki/Bob_Ross) as lessons grounded `[beans]` in evidence past and present. Mother nature knows the trick to redding up any mess `[Pittsburghese - to redd up is to tidy up]`. 
 
-# IN CONCLUSION: [bad way to end a paper, good thing this is a poem.]
+# IN CONCLUSION: bad way to end a paper, `[good thing this is a poem.]`
 
-When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized over and over again in many past medi[ums][a]. REAL-LIFE Mister[Miss] [Parker]Rogers [Park][Neighborhood] and [Tay]Bob Brown[Ross]. 
+When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`. REAL-LIFE Mister[Miss] [Parker]Rogers [Park][Neighborhood] and [Tay]Bob Brown[Ross]. 
 Thank you!
 
