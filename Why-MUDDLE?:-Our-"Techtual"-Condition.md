@@ -9,8 +9,8 @@ Node to node, hooking lines, edge to edge. Misunderstood when looked upon with `
 
 More narratives mean[s] `[as in averages, pun]` more faces `[cite: historical evidence]`[:iphone:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Notes_181108_213158_4f6.pdf) `[cite: Julia Rose - ethical representations of histories starting with empathy. Defined in 3 parts - Faces, Historical Evidence, Narratives]`[:orange_book:](http://interpretingdifficulthistory.com/). Digital humanities remains unanimously re-definable [THEN][until][WHEN] we restructure the question `[use active voice]` from what it is to who? and where? and how? And when? 
 
-A steadfast retort: 
-> WE THE PEOPLE must unequivocally answer such inquiries with the commitment and habituation of collaborative and accessible spaces. We see this as a digital humanitarian occupation of our COLLECTIVE knowledge and shared memory.
+A steadfast retort:   
+> **WE THE PEOPLE must unequivocally answer such inquiries with the commitment and habituation of collaborative and accessible spaces. We see this as a digital humanitarian occupation of our COLLECTIVE knowledge and shared memory.**
 
 What more could a single spider hope for when building it's network of sticky no[d][t]es. These tethered knots need not untie.
 
