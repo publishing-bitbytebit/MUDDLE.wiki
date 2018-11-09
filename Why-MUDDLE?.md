@@ -68,8 +68,11 @@ Shouldn't we learn from past processes?
   
 Leaves at the door, on tiled floors and found amongst the jackets and the shoes, are summertime footprints in the sand and snowy boot so[u]l[e]s found the morning after a [silent night](https://en.wikipedia.org/wiki/Silent_Night).  
 Evidence of witnesses, not each singularly, but as a collective.  
-Not just the faces but the eyes, and hands, mouths, and ears consuming `sno-balls`[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png) and rays of sunshine.   
-That's the backyard I wanna be in.   
+Not just the faces but the eyes, and hands, mouths, and ears   
+consuming `sno-balls`[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png) and rays of sunshine.   
+  
+_**That's the backyard I wanna be in.**_  
+  
 Where data points to nature and she nurtures our pathways with the creations of each other.  
 `[Iterations]`  
 `Spilt coffee`[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains but spilled milk spoils.  
