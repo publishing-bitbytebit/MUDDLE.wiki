@@ -13,10 +13,6 @@ Creating and collaborating is our primary goal in the MUDDLE Backyard. To do thi
 
 ### Path Three: MUDDLE from GitHub Desktop [:computer:](https://help.github.com/desktop/guides/)  
   
-
-***
-  
-  
 ## _Share your experience with [the][our] neighborhood._  
 
 ### Pin to the [NeighBBoard](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox/neighBBoard).  
