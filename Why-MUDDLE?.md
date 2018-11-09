@@ -3,8 +3,8 @@ Waiting for a web of these [knowledge sites](), sticky spots.
 It makes one w[a][o]nder; Where did the spiders go? `cite: LeTriec[s]e`[:scroll:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Gmail%20-%20Fwd_%20For%20the%20Muddle.pdf)  
 Certainly never staying just where they (grow) `[correct to grew]`.   
   
-An [animal farm's](https://en.wikipedia.org/wiki/Animal_Farm) perspective spans too far for one farmer to sow `cite: Tay`:mega:, but 
-[CHARLOTTE](https://en.wikipedia.org/wiki/Charlotte%27s_Web) knows the benefit of a spider's view.  
+An [animal farm's](https://en.wikipedia.org/wiki/Animal_Farm) perspective spans too far for one farmer to sow `cite: Tay`:mega:,  
+but [CHARLOTTE](https://en.wikipedia.org/wiki/Charlotte%27s_Web) knows the benefit of a spider's view.  
 (Outward looking in) `[reverse]`: Node to node, hooking lines, edge to edge.  
 Misunderstood when looked upon with haste `[cite: newtFire Introduction to Network Analysis]` [:milky_way:](http://ebeshero.github.io/thalaba/cytosc.html).   
 Because It takes time to get used to the quirks of this daily race.  
