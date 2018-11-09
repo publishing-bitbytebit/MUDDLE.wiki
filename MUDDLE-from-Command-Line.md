@@ -7,7 +7,7 @@ Once you've created your GitHub Account, you will need to download Git on your l
 **Step Three: Fork MUDDLE repo on GitHub**  
 Next, you will need to Fork the master MUDDLE repository. The option to Fork is located on the top right of the master MUDDLE repository page on GitHub. Once you hit Fork, you will see a page that looks like this:   
 
-![A screenshot of a fork poking a TV Dinner: GitHub's visual representation for Forking a public repository. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/FirstWeFork.png)  
+![A screenshot of a fork poking a TV Dinner: GitHub's visual representation for Forking a public repository. ](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow/FirstWeFork.png)  
 Once you've forked your copy of the master MUDDLE repository, you will see it listed among the others in "Your Repositories" on GitHub. 
 
 **Step Four: Clone Forked MUDDLE repo to Local Machine**  
@@ -20,7 +20,7 @@ Next, you will need to clone your forked MUDDLE repo to your local device. To do
 
 Once you do this, you will see that that a copy of all the existing files from your forked MUDDLE repo are now listed in your local directory.  
 
-![A screenshot of the process to clone the master MUDDLE repository to your local device.](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/MuddleRepo.png)   
+![A screenshot of the process to clone the master MUDDLE repository to your local device.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow/MuddleRepo.png)   
 
 **Step Five: Create upstream to MUDDLE repo on Local Machine**  
 Ok, now that you've cloned your MUDDLE repo at the command line, it's time to create the upstream from which the MUDDLE community's changes and version history derives. Every time you want to commit changes to your files on your local branch, you will need to pull in the changes from the MUDDLE Upstream; we'll discuss this in more detail later. 
@@ -29,13 +29,13 @@ For now, enter this command in your terminal:
 > Then to verify you have correctly set the URL for upstream use this command:  
 > **git remote -v**
 
-![A screenshot showing the commands needed to create and view MUDDLE upstream.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow_screenshots/setupUpstream.png)  
+![A screenshot showing the commands needed to create and view MUDDLE upstream.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow/setupUpstream.png)  
 Once you've created your upstream, check your status by entering the command, **git status**. You should see a message that says **"Your branch is up to date with 'origin/master'"**. This is how you'll know you're ready to begin saving work to your local directory. 
 
 **Step Six: Save Work to Sandbox using [House File Naming Conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md)**  
 Now we are going to go over adding and committing files from your local computer to your online FORKED MUDDLE repo. First, you will need to open your MUDDLE folder and navigate to the "Sandbox" folder. Then, add an author/artist folder following the [House File Naming Conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md). For each work (i.e. poem, graphic, etc.) you will create a new folder within that larger author/artist directory. Once you've moved all your files into the appropriate folders, you must "add" and "commit" them at the command line in order for your changes in your local branch to take effect in the public repository. 
 
-![A screenshot of adding and committing files in git bash.](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/addingArt.png) 
+![A screenshot of adding and committing files in git bash.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow/addingArt.png) 
 
 **Step Seven: Add and Commit changes via Command Line / Git Bash**  
 > _WARNING! Always be sure to "pull" both from your remote (or "online") FORKED repo and upstream before you "add" or "commit" changes in your local directory. Why is this important? When you enter the following commands, you make sure your cloned MUDDLE repo, on your computer, takes in all the changes other users made to the _their_ cloned MUDDLE repos (that have been accepted into the group sandbox by MUDDLE editors) while you were working on your projects, as well as any changes you might have made directly to your FORKED repo using GitHub's online interface. By pulling before you commit, you prevent what is known as a "merge conflict." More info on "merge conflicts" can be found on our Troubleshooting page (link coming soon)._
@@ -55,24 +55,24 @@ Then it will list the files that have been changed. Next, you will enter the com
  
 Once you see that message, all you have to do is enter **git push** and your changes will be sent to your online FORKED repository.  
 
-![A screenshot showing how a user would commit then push their changes to the cloud repo from their local branch. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/commitToArt.png)
+![A screenshot showing how a user would commit then push their changes to the cloud repo from their local branch. ](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow/commitToArt.png)
 
 You will see the items you added appear in the "Sandbox" folder in your Forked MUDDLE repo on GitHub. 
 
-![A screenshot of files added to master MUDDLE repo via command line. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/committedArt.png)
+![A screenshot of files added to master MUDDLE repo via command line. ](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow/committedArt.png)
 
 **Step Eight: Create a pull request on GitHub from your Forked MUDDLE repo to the main MUDDLE repo**  
 Next, you will merge your changes with the master MUDDLE repo by selecting "New pull request." Select "Create pull request."  
   
-![A screenshot of a sample Pull Request on GitHub. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/theDetails_pullRequest.png)  
+![A screenshot of a sample Pull Request on GitHub. ](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow/theDetails_pullRequest.png)  
 
 Once we see you've made a "pull request" we will accept it and merge the changes from your FORK into the main MUDDLE repo.   
-![A screenshot of an editor merging pull requests from MUDDLERS.](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/weInviteYouToPlay.png)
+![A screenshot of an editor merging pull requests from MUDDLERS.](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow/weInviteYouToPlay.png)
 
 **Step Nine: Pull Upstream**  
 We're almost there! Next (back in your command prompt), "cd" to your MUDDLE folder and "pull" changes from the master MUDDLE repo into your local branch using the command **git pull upstream master**. In your Git terminal, you'll see a breakdown of what changed since you last pulled.
   
-![A screenshot of pulling changes into local directory. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/pullUpstream.png)  
+![A screenshot of pulling changes into local directory. ](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow/pullUpstream.png)  
 
 **Step Ten: Sync Up the Repos**  
 Next, check your status—you should receive a message that says,
@@ -81,7 +81,7 @@ Next, check your status—you should receive a message that says,
 
 Then, enter **git push** to send those changes to your online, FORKED repo.  
   
-![A screenshot of a user syncing repos from their Git Bash Terminal. ](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/WorkFlow_screenshots/syncUp.png) 
+![A screenshot of a user syncing repos from their Git Bash Terminal. ](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/WorkFlow/syncUp.png) 
 
 
 _**Congratulations! You are officially a MUDDLER.**_ 
