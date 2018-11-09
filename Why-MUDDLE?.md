@@ -10,9 +10,11 @@ Misunderstood when looked upon with haste
 `[cite: newtFire Introduction to Network Analysis]` [:milky_way:](http://ebeshero.github.io/thalaba/cytosc.html).    
 Because It takes time to get used to the quirks of this daily race.  
   
-Lifes `[autocorrect v to f]` _**NO, I mean LIFES**_ exist in their singularity but also in an inevitable solidarity. 
+Lifes `[autocorrect v to f]` 
+_**NO, I mean LIFES**_ exist in their singularity but also in an inevitable solidarity. 
 
-More narratives mean[s] `[as in averages, pun]` more faces `[cite: historical evidence]`[:iphone:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Notes_181108_213158_4f6.pdf) `[cite: Julia Rose - ethical representations of histories starting with empathy. Defined in 3 parts - Faces, Historical Evidence, Narratives]`[:orange_book:](http://interpretingdifficulthistory.com/).  
+More narratives mean[s] `[as in averages, pun]` more faces `[cite: historical evidence]`[:iphone:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Notes_181108_213158_4f6.pdf)   
+`[cite: Julia Rose - ethical representations of histories starting with empathy. Defined in 3 parts - Faces, Historical Evidence, Narratives]`[:orange_book:](http://interpretingdifficulthistory.com/).  
   
 [Digital [h][H]umanities remain[s] unanimously re-definable](https://whatisdigitalhumanities.com/)  
 [THEN][until][WHEN] we restructure the question `[use active voice]` from what it is   
@@ -33,8 +35,7 @@ A telescope aids the journey to such depths.
 HOLDFAST when TECHNOLOGY serves DISCOVERY.  
   
 And [R[hy][i]mes of ancient mariners](https://www.poetryfoundation.org/poems/43997/the-rime-of-the-ancient-mariner-text-of-1834) hark a similar tune.  
-Pitched to the right cloud, waves turn to rain and it's foolish how quick we blame  
-our ODDS when it could be quantifiably readable.  
+Pitched to the right cloud, waves turn to rain and it's foolish how quick we blame our ODDS when it could be quantifiably readable.  
  
 With a way to measure and record the cartographer has no bounds building knowledge that CONNECTS US ALL.  
 AND in a world where the ship is commissioned, but the cargo is our data -- we must be pirates.  
@@ -42,7 +43,8 @@ The kind that question wavy lines of pirate lives, sins and [Vine](https://vine.
  
 with that much booty on the line.  
   
-[Spiders clinging to waterspouts spark bouts of silliness](https://www.youtube.com/watch?v=w_lCi8U49mY) for good reason. Nature has better form `cite: Tay`:mega:.  
+[Spiders clinging to waterspouts spark bouts of silliness](https://www.youtube.com/watch?v=w_lCi8U49mY) for good reason.  
+Nature has better form `cite: Tay`:mega:.  
 
 # < Section Title >  Poster Printing: Polluted Pains
 
@@ -52,18 +54,34 @@ No matter the banks, when upstream is muddled with pollution we know not to drin
 
 Why do paper jams and [hanging chads](https://en.wikipedia.org/wiki/Chad_(paper)) fight our input - introducing errors?  Faults in our technology - no matter the medium - broken branches or fallen trees. We're so quick to blame the storm.
 
-A game of [monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) clear as day - when the [greenbacks](https://en.wikipedia.org/wiki/Greenback_Party) hit the bank, we're off to the cutting board.
+A game of [monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) clear as day - when the [greenbacks](https://en.wikipedia.org/wiki/Greenback_Party) hit the bank,  
+we're off to the cutting board.
 [:scissors:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/PosterCutting.jpg)
 
-Data leaves a [trail of tears](https://en.wikipedia.org/wiki/Trail_of_Tears) and blood muddled into one, but only if you look away when they go to slice. 
+Data leaves a [trail of tears](https://en.wikipedia.org/wiki/Trail_of_Tears) and blood muddled into one,  
+but only if you look away when they go to slice.  
 
-Tuning in we see the destruction `[production]` of a tsunami. NATURE self-corrects and therefore cannot be blamed `[shamed]` for her revisions. Have we ever cared to consider her process whilst watching with critical eyes not of analysis but of judgement? Shouldn't we learn from past processes?
-
-Leaves at the door, on tiled floors and found amongst the jackets and the shoes, are summertime footprints in the sand and snowy boot so[u]l[e]s found the morning after a [silent night](https://en.wikipedia.org/wiki/Silent_Night). Evidence of witnesses, not each singularly, but as a collective. Not just the faces but the eyes, and hands, mouths, and ears consuming `sno-balls`[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png) and rays of sunshine. That's the backyard I wanna be in. Where data points to nature and she nurtures our pathways with the creations of each other. `[Iterations]`
-`Spilt coffee`[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains but spilt milk spoils. Embracing the spots on this tablecloth means making mistakes but seeing the [happy accidents](https://en.wikipedia.org/wiki/Bob_Ross) as lessons grounded `[beans]` in evidence past and present. Mother nature knows the trick to redding up any mess `[Pittsburghese - to redd up is to tidy up]`. 
+Tuning in we see the destruction `[production]` of a tsunami.  
+NATURE self-corrects and therefore cannot be blamed `[shamed]` for her revisions.   
+Have we ever cared to consider her process whilst watching with critical eyes not of analysis but of judgement?  
+Shouldn't we learn from past processes?  
+  
+Leaves at the door, on tiled floors and found amongst the jackets and the shoes, are summertime footprints in the sand and snowy boot so[u]l[e]s found the morning after a [silent night](https://en.wikipedia.org/wiki/Silent_Night).  
+Evidence of witnesses, not each singularly, but as a collective.  
+Not just the faces but the eyes, and hands, mouths, and ears consuming `sno-balls`[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png) and rays of sunshine.   
+That's the backyard I wanna be in.   
+Where data points to nature and she nurtures our pathways with the creations of each other.  
+`[Iterations]`  
+`Spilt coffee`[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains but spilled milk spoils.  
+Embracing the spots on this tablecloth means making mistakes but seeing the [happy accidents](https://en.wikipedia.org/wiki/Bob_Ross) as lessons grounded `[beans]` in evidence  
+past and present.   
+Mother nature knows the trick to redding up any mess `[Pittsburghese - to redd up is to tidy up]`. 
 
 # IN CONCLUSION _**that's a terrible way to end a paper**_, `[good thing this is a poem.]`
 
-When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`. REAL-LIFE _**[Miss]**_ Mister _**[Parker]**_ Rogers [Park][Neighborhood] and `[Tay]` Bob `[Brown]` Ross. 
+When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`.  
+
+The REAL-LIFE _**[Miss]**_ Mister _**[Parker]**_ Rogers [Park][Neighborhood] and `[Tay]` Bob `[Brown]` Ross.   
+
 Thank you!
 
