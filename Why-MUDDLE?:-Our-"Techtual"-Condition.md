@@ -35,6 +35,7 @@ No matter the banks, when upstream is muddled with pollution we know not to drin
 Why do paper jams and [hanging chads](https://en.wikipedia.org/wiki/Chad_(paper)) fight our input - introducing errors?  Faults in our technology - no matter the medium - broken branches or fallen trees. We're so quick to blame the storm.
 
 A game of [monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) clear as day - when the [greenbacks](https://en.wikipedia.org/wiki/Greenback_Party) hit the bank, we're off to the cutting board.
+![an image of Tay cutting our first conference poster for the MUDDLE workshop, 2018](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/PosterCutting.jpg)
 
 Data leaves a trail of tears and blood muddled into one, but only if you look away when they go to slice. 
 
