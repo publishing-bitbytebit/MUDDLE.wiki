@@ -1,5 +1,5 @@
 # Go to the backyard and play!
-Creating and collaborating are the primary goals of MUDDLE_mag editors. To do this we must have MUDDLErs in the sandbox. We believe that [m]any path[s] to the sandbox foster[s] a neighborly workspace that does not hinder the creative process but instead offers a greater chance of finding a workflow and network of neighbors that aligns with each MUDDLErs' unique playtime experience while simultaneously contributing to the magazine with the utmost efficiency. 
+Creating and collaborating is our primary goal in the MUDDLE Backyard. To do this we must have MUDDLErs in the sandbox. We believe that [m]any path[s] to the sandbox foster[s] a neighborly workspace that does not hinder the creative process but instead offers a greater chance of finding a workflow and network of neighbors that aligns with each MUDDLErs' unique playtime experience. Plus, come Spring there will be a wealth of MUDDLE to sift through as we move things into the house for publication in the mag.
   
 ## _Choose your path._
 
