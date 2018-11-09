@@ -11,6 +11,8 @@ One of our primary goals, as editors, is to get MUDDLERS into the sandbox: creat
 
 ## _Share your experience with [the][our] neighborhood._  
 
-### Pin to the [NeighBBoard](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox/neighBBoard) - Inside of [the sandbox](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox) the best neighbors share their journeys of sandy stories and art supplies.  
+### Pin to the [:pushpin: NeighBBoard :pushpin:](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox/neighBBoard):  
+Inside of [the sandbox](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox) the best neighbors share their journeys of sandy stories and art supplies.  
   
-### Pass Notes - MUDDLErs are encouraged to ask - _"Won't you be my neighbor?" Whether writing a comment when submitting a pull request or starting discussions in your or [our backyard](https://github.com/taylorcate/MUDDLE/issues) you can be sure you always have a neighbor in us. As editors and artists, we strive to make playtime fun but understand accidents happen. Just ask for [first-aid](https://github.com/taylorcate/MUDDLE/labels/first-aid)!
+### :inbox_tray: Pass Notes :outbox_tray:  : 
+MUDDLErs are encouraged to ask - _"Won't you be my neighbor?" Whether writing a comment when submitting a pull request or starting discussions in your or [our backyard](https://github.com/taylorcate/MUDDLE/issues) you can be sure you always have a neighbor in us. As editors and artists, we strive to make playtime fun but understand accidents happen. Just ask for [first-aid](https://github.com/taylorcate/MUDDLE/labels/first-aid)!
