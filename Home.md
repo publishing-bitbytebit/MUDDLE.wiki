@@ -1,4 +1,4 @@
-# Welcome to the MUDDLE!  
+# Welcome to the Backyard!  
   
 ![The MUDDLE Backyard. Illustrated by Taylor Brown](https://raw.githubusercontent.com/taylorcate/MUDDLE/master/PromotionalMaterials/InHouse/Farmhouse/MWM2018_ConferencePoster2_V7.png)
   
