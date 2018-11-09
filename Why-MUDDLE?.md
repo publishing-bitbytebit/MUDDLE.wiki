@@ -24,7 +24,7 @@ Landing among the stars can't be enough, aim beyond the moon. A telescope aids t
 
 And [R[hy][i]mes of ancient mariners](https://www.poetryfoundation.org/poems/43997/the-rime-of-the-ancient-mariner-text-of-1834) hark a similar tune. Pitched to the right cloud, waves turn to rain and it's foolish how quick we blame our odds when it could be quantifiably readable. WITH a way to measure and record the cartographer has no bounds building knowledge THAT connects us all. AND in a world where the ship is commissioned but the cargo is our data we must be pirates. The kind that question wavy lines of pirate lives, sins and [Vine](https://vine.co/) `[deceased due to deprecated data]`, with that much booty on the line. 
 
-Spiders clinging to waterspouts spark bouts of silliness for good reason. Nature has better form.
+[Spiders clinging to waterspouts spark bouts of silliness](https://www.youtube.com/watch?v=w_lCi8U49mY) for good reason. Nature has better form.
 
 # Section Title: Poster Printing: Polluted Pains
 
