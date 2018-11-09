@@ -1,4 +1,4 @@
-# Section Title > Connecting Threads.
+# < Section Title > Connecting Threads.
 Waiting for a web of these [knowledge sites](), sticky spots.
 It makes one w[a][o]nder; Where did the spiders go? `cite: LeTriec[s]e`[:scroll:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Gmail%20-%20Fwd_%20For%20the%20Muddle.pdf)
 Certainly never staying just where they (grow) `[correct to grew]`. 
@@ -26,7 +26,7 @@ And [R[hy][i]mes of ancient mariners](https://www.poetryfoundation.org/poems/439
 
 [Spiders clinging to waterspouts spark bouts of silliness](https://www.youtube.com/watch?v=w_lCi8U49mY) for good reason. Nature has better form `cite: Tay`:mega:.
 
-# Section Title >  Poster Printing: Polluted Pains
+# < Section Title >  Poster Printing: Polluted Pains
 
 She t[aps][ypes] her digits on the cash register in a room labeled lab when I'm suddenly made aware of the money that runs through institutional streams. 
 
