@@ -5,7 +5,7 @@ Certainly never staying just where they (grow) `[correct to grew]`.
 
 An [animal farm's](https://en.wikipedia.org/wiki/Animal_Farm) perspective spans too far for one farmer to sow `cite: Tay`:mega:, but 
 [CHARLOTTE](https://en.wikipedia.org/wiki/Charlotte%27s_Web) knows the benefit of a spider's view. (Outward looking in) `[reverse]`:
-Node to node, hooking lines, edge to edge. Misunderstood when looked upon with `[cite: newtFire Introduction to Network Analysis]` [:milky_way:](http://ebeshero.github.io/thalaba/cytosc.html) haste. Because It takes time to get used to the quirks of this daily race: lifes `[autocorrect v to f]` _**NO, I mean LIFES**_ exist in their singularity but also in an inevitable solidarity. 
+Node to node, hooking lines, edge to edge. Misunderstood when looked upon with haste `[cite: newtFire Introduction to Network Analysis]` [:milky_way:](http://ebeshero.github.io/thalaba/cytosc.html). Because It takes time to get used to the quirks of this daily race: lifes `[autocorrect v to f]` _**NO, I mean LIFES**_ exist in their singularity but also in an inevitable solidarity. 
 
 More narratives mean[s] `[as in averages, pun]` more faces `[cite: historical evidence]`[:iphone:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Notes_181108_213158_4f6.pdf) `[cite: Julia Rose - ethical representations of histories starting with empathy. Defined in 3 parts - Faces, Historical Evidence, Narratives]`[:orange_book:](http://interpretingdifficulthistory.com/). Digital humanities remain unanimously re-definable [THEN][until][WHEN] we restructure the question `[use active voice]` from what it is to who? and where? and how? And when? 
 
