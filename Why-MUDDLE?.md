@@ -14,7 +14,7 @@ Lifes `[autocorrect v to f]`
 _**NO, I mean LIFES**_   
 exist in their singularity but also in an inevitable solidarity. 
 
-More narratives mean[s] `[as in averages, pun]` more faces `[cite: historical evidence]`[:iphone:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Notes_181108_213158_4f6.pdf)   
+More narratives mean[s] `[as in averages]` more faces `[cite: historical evidence]`[:iphone:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Notes_181108_213158_4f6.pdf)   
 `[cite: Julia Rose - ethical representations of histories starting with empathy. Defined in 3 parts - Faces, Historical Evidence, Narratives]`[:orange_book:](http://interpretingdifficulthistory.com/).  
   
 [Digital [h][H]umanities remain[s] unanimously re-definable](https://whatisdigitalhumanities.com/)  
