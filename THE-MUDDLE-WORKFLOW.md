@@ -7,11 +7,11 @@ Creating and collaborating is our primary goal in the MUDDLE Backyard. To do thi
    
 ## _Choose your path._
 
-### Path One: [MUDDLE from Command Line](https://github.com/taylorcate/MUDDLE/wiki/MUDDLE-from-Command-Line) [:star:](https://help.github.com/articles/managing-files-using-the-command-line/)     
+**Path One:** [MUDDLE from Command Line](https://github.com/taylorcate/MUDDLE/wiki/MUDDLE-from-Command-Line) [:star:](https://help.github.com/articles/managing-files-using-the-command-line/)     
 
-### Path Two: MUDDLE from GitHub [:octocat:](https://help.github.com/articles/managing-files-on-github/)   
+**Path Two:** MUDDLE from GitHub [:octocat:](https://help.github.com/articles/managing-files-on-github/)   
 
-### Path Three: MUDDLE from GitHub Desktop [:computer:](https://help.github.com/desktop/guides/)  
+**Path Three:** MUDDLE from GitHub Desktop [:computer:](https://help.github.com/desktop/guides/)  
   
 ## _Share your experience with [the][our] neighborhood._  
 
