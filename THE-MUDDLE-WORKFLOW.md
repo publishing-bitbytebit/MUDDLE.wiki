@@ -8,7 +8,9 @@ Creating and collaborating are the primary goals of MUDDLE_mag editors. To do th
 ### Path Two: MUDDLE from GitHub [:octocat:](https://help.github.com/articles/managing-files-on-github/)   
 
 ### Path Three: MUDDLE from GitHub Desktop [:computer:](https://help.github.com/desktop/guides/)  
-
+  
+  
+  
 ## _Share your experience with [the][our] neighborhood._  
 
 ### Pin to the [NeighBBoard](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox/neighBBoard).  
