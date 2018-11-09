@@ -6,4 +6,6 @@ One of our primary goals, as editors, is to get MUDDLERS into the sandbox: creat
 
 ## Path Two: [MUDDLE from GitHub](https://github.com/taylorcate/MUDDLE/wiki/MUDDLE-from-GitHub)  
 
-## Path Three: [MUDDLE from GitHub Desktop](https://github.com/taylorcate/MUDDLE/wiki/MUDDLE-from-GitHub-Desktop)  
+## Path Three: [MUDDLE from GitHub Desktop](https://github.com/taylorcate/MUDDLE/wiki/MUDDLE-from-GitHub-Desktop)
+
+# Share your experience with [the][our] neighborhood.  
