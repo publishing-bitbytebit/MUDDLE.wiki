@@ -83,7 +83,7 @@ Mother nature knows the trick to redding up any mess
 
 When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`.  
 
-The REAL-LIFE _**[Miss]**_ Mister _**[Parker]**_ Rogers [Park][Neighborhood] and `[Tay]` Bob `[Brown]` Ross.   
+The REAL-LIFE _**[Miss]**_ Mister _**[Parker]**_ Rogers Park|Neighborhood and `[Tay]` Bob `[Brown]` Ross.   
 
 Thank you!
 
