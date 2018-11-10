@@ -15,7 +15,7 @@ Creating and collaborating is our primary goal in the MUDDLE Backyard. To do thi
 ## _Share your experience with [the][our] neighborhood._  
 
 ### Pin to the [NeighBBoard](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox/neighBBoard).  
-Inside of [the sandbox](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox) the best neighbors share their journeys of sandy stories and art supplies. Let us know your additions to the sandbox and include a look into your process by labeling your pull request with [the neighBBoard label](https://github.com/taylorcate/MUDDLE/labels/neighbboard). 
+Inside of [the sandbox](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox) the best neighbors share their journeys of sandy stories and art supplies. Let us know your additions to the sandbox include a look into your process by labeling your pull request with [the neighBBoard label](https://github.com/taylorcate/MUDDLE/labels/neighbboard). 
   
 ### Pass Notes. 
 MUDDLErs are encouraged to ask - _"Won't you be my neighbor?"_ Whether [writing a comment when submitting a pull request](https://github.com/taylorcate/MUDDLE/pull/6) or starting discussions in [our backyard](https://github.com/taylorcate/MUDDLE/issues) you can be sure you'll always have a neighbor. As editors and artists, we strive to make playtime fun but understand accidents happen. Just ask for first-aid by labeling your pull request or issue with the [first-aid label](https://github.com/taylorcate/MUDDLE/labels/first-aid).  
