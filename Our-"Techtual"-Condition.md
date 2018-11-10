@@ -13,6 +13,6 @@ The issue with this model is that the actors cannot fully conceptualize the work
 I have a vision of a version-controlled human record, recorded by teams of actors who are experts in their fields and who feel completely at home on the command line, regardless of their training in software development—humanities scholars and humanists, more generally, making commits and forking versions without hesitation. It's an optimistic dream, but not entirely far-fetched. GitHub is _already_ equipped to manage non-computational content and lends itself particularly well to textual versioning. It's going to take some courage on the part of the humanists to trust in their ability to understand the software, but there is no difference in the acuity of a developer and a humanist to memorize a list of commands. 
   
 # A Miss [Mister] Parker, |Rogers| Park [Neighborhood] Perspective:
-One Cold-Brew too many.[🍦☕️](https://drive.google.com/file/d/1HfLnro6JhJpDZO4DY2Cs-kIBjLX0r7yA/view?usp
+One Cold-Brew too many.[🍦☕️]
 
 [fn:fx][Crea]tor's [notes]() after a cold[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png)read for a p{resenation{erformance that's yet to be given.
