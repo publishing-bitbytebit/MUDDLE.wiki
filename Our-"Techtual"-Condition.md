@@ -15,4 +15,4 @@ I have a vision of a version-controlled human record, recorded by teams of actor
 # A Miss [Mister] Parker, |Rogers| Park [Neighborhood] Perspective:
 One Cold-Brew too many.[🍦☕️](https://drive.google.com/file/d/1HfLnro6JhJpDZO4DY2Cs-kIBjLX0r7yA/view?usp
 
-[fn:fx][Crea]tor's [notes](https://docs.google.com/document/d/1B-MRGZ7ZtaLE0onYsEsb5r5l6-T0NhUk_UX-XZ1UVG0/edit?usp=sharing) after a cold[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png)read for a p{resenation{erformance that's yet to be given.
+[fn:fx][Crea]tor's [notes]() after a cold[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png)read for a p{resenation{erformance that's yet to be given.
