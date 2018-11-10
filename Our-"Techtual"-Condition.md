@@ -13,3 +13,4 @@ The issue with this model is that the actors cannot fully conceptualize the work
 I have a vision of a version-controlled human record, recorded by teams of actors who are experts in their fields and who feel completely at home on the command line, regardless of their training in software development—humanities scholars and humanists, more generally, making commits and forking versions without hesitation. It's an optimistic dream, but not entirely farfetched. GitHub is _already_ equipped to manage non-computational content and lends itself particularly well to textual versioning. It's going to take some courage on the part of the humanists to trust in their ability to understand the software, but there is no difference in the acuity of a developer and a humanist to memorize a list of commands. 
   
 # A Miss [Mister] Parker, |Rogers| Park [Neighborhood] Perspective:
+Notes on a presenation that hasn't been given yet](
