@@ -1,4 +1,6 @@
-# < Section Title > Connecting Threads.
+# Signs in the Neighborhood 
+
+## < Section Title > Connecting Threads.
 Waiting for a web of these [knowledge sites](), sticky spots.  
 It makes one w[a][o]nder; Where did the spiders go? `cite: LeTriec[s]e`[:scroll:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Gmail%20-%20Fwd_%20For%20the%20Muddle.pdf)  
 Certainly never staying just where they (grow) `[correct to grew]`.   
@@ -47,7 +49,7 @@ with that much booty on the line.
 [Spiders clinging to waterspouts spark bouts of silliness](https://www.youtube.com/watch?v=w_lCi8U49mY) for good reason.  
 Nature has better form `cite: Tay`:mega:.  
 
-# < Section Title >  Poster Printing: Polluted Pains
+## < Section Title >  Poster Printing: Polluted Pains
 
 She t[aps][ypes] her digits on the cash register in a room labeled lab and we're suddenly made aware of the money that runs through institutional streams. 
 
@@ -80,7 +82,7 @@ past and present.
 Mother nature knows the trick to redding up any mess  
 `[Pittsburghese - to redd up is to tidy up]`. 
 
-# IN CONCLUSION < _**that's a terrible way to end a paper**_ `[good thing this is a poem.]`
+## IN CONCLUSION < _**that's a terrible way to end a paper**_ `[good thing this is a poem.]`
 
 When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`.  Form and function hand in hand with creative vision. That's the ticket!
 
