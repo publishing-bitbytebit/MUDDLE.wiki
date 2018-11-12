@@ -1,7 +1,7 @@
 # Signs in the Neighborhood 
 
 ## < Section Title > Connecting Threads.
-Waiting for a web of these [knowledge sites](), sticky spots.  
+Waiting for a web of these knowledge sites, sticky spots.  
 It makes one w[a][o]nder; Where did the spiders go? `cite: LeTriec[s]e`[:scroll:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Gmail%20-%20Fwd_%20For%20the%20Muddle.pdf)  
 Certainly never staying just where they (grow) `[correct to grew]`.   
   
