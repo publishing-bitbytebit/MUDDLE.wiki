@@ -14,6 +14,9 @@ Creating and collaborating is our primary goal in the MUDDLE Backyard. To do thi
   
 ## _Share your experience with [the][our] neighborhood._  
 
+### Check [House Styles](https://github.com/taylorcate/MUDDLE/tree/master/HouseStyles).
+MUDDLErs we're here to help. We have laid out our community standards in [House Styles](https://github.com/taylorcate/MUDDLE/tree/master/HouseStyles) - such as [file naming conventions](https://github.com/taylorcate/MUDDLE/blob/master/HouseStyles/FileNamingConventions.md)
+
 ### Pin to the [NeighBBoard](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox/neighBBoard).  
 Inside of [the sandbox](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox) the best neighbors share their journeys of sandy stories and art supplies. When editors notice your additions to the sandbox or NeighBBoard include a look into your process we'll label your pull request or backyard discussion (issue on issues board) with [the neighBBoard label](https://github.com/taylorcate/MUDDLE/labels/neighbboard). 
   
