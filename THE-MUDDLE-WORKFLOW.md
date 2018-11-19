@@ -1,5 +1,5 @@
-![The MUDDLE collage. Featuring art and poetry by Rebecca Parker and illustrations by Taylor Brown](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/CallForPlay/DHCS_MwMPoster1.png)  
 Creating and collaborating is our primary goal in the MUDDLE Backyard. To do this we must have MUDDLErs in the sandbox. We believe that [m]any path[s] to the sandbox foster[s] a neighborly workspace that does not hinder the creative process but instead offers a greater chance of finding a workflow and network of neighbors that aligns with each MUDDLErs' unique playtime experience. Plus, come Spring there will be a wealth of MUDDLE to sift through as we move things into the house for publication in the mag.  
+![The MUDDLE collage. Featuring art and poetry by Rebecca Parker and illustrations by Taylor Brown](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/CallForPlay/DHCS_MwMPoster1.png) 
 
 ***
   
