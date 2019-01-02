@@ -1,5 +1,7 @@
 # Welcome to the Backyard!  
   
+http://bit.ly/MUDDLEmag  
+
 ![The MUDDLE Backyard in Winter. Illustrated by Taylor Brown](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Farmhouse/Backyard_Winter2018.png)
   
 ## Letter from the Editor
