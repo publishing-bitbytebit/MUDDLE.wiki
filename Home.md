@@ -22,4 +22,4 @@ Check out the conference program here: http://ctsdh.org/dhcs2018/
 "Git-ing Control: Versioning Textual and Visual Cultures in the 'Techtual' Age," presented by Taylor Brown and Rebecca Parker. 
 
 **March 29th, 2019: 1:30-3:00 PM - CTSDH FELLOW WORKSHOP**  
-"MUDDLE with Me: Using the Digital Lit Mag Framework to Facilitate Meaningful Connections," presented by Taylor Brown. 
+"MUDDLE with Me: Using a Digital-Periodical Framework to Facilitate Meaningful Connections," presented by Taylor Brown. 
