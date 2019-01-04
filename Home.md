@@ -21,7 +21,7 @@ Check out the conference program here: http://ctsdh.org/dhcs2018/
 **December 12th, 2018: 2:00-4:00 PM - CS END OF THE YEAR PRESENTATIONS**  
 "Git-ing Control: Versioning Textual and Visual Cultures in the 'Techtual' Age," presented by Taylor Brown and Rebecca Parker. 
 
-**January 3rd, 2019: 10:15 AM-12:15 PM [#mlaaha19](https://twitter.com/search?q=%23mlaaha19&src=typd) THATcamp SESSION & DORK SHORTS LIGHTNING ROUND**  
+**January 3rd, 2019: 10:15 AM-12:15 PM - DORK SHORTS LIGHTNING ROUND & [#mlaaha19](https://twitter.com/search?q=%23mlaaha19&src=typd) THATcamp SESSION**  
 "An Invite to Play" & "Git and GitHub 101," presented by Rebecca Parker.   
 Check out the THATcamp schedule here: http://ahamla.thatcamp.org/schedule/
 
