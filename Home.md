@@ -17,4 +17,10 @@ All participants who begin MUDDLING in the fall of 2018 will be considered for p
 
 **November 10th, 2018: 10:00-11:00 AM - DHCS COLLOQUIUM MORNING WORKSHOP**
 
-Come out and hear us talk about MUDDLE at the 2018 DHCS Colloquium during our morning workshop: "MUDDLE with Me: Celebrating the Mess Before the Magic." Check out the conference program here: http://ctsdh.org/dhcs2018/
+"MUDDLE with Me: Celebrating the Mess Before the Magic," presented by Taylor Brown and Rebecca Parker.  
+Check out the conference program here: http://ctsdh.org/dhcs2018/
+
+**December 12th, 2018: 2:00-4:00 PM - CS END OF THE YEAR PRESENTATIONS**  
+"Git-ing Control: Versioning Textual and Visual Cultures in the 'Techtual' Age," presented by Taylor Brown and Rebecca Parker. 
+
+
