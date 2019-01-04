@@ -11,12 +11,10 @@ Sincerely, Tay Brown
 
 ## MUDDLE TIMELINE  
 
-**November 2nd, 2018 - [MUDDLE CALL FOR PLAY](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/CallForPlay/CFP_MM_11-2.png)**
-
+**November 2nd, 2018 - [MUDDLE CALL FOR PLAY](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/CallForPlay/CFP_MM_11-2.png)**  
 All participants who begin MUDDLING in the fall of 2018 will be considered for publication in the MAY 2019 issue.
 
-**November 10th, 2018: 10:00-11:00 AM - DHCS COLLOQUIUM MORNING WORKSHOP**
-
+**November 10th, 2018: 10:00-11:00 AM - DHCS COLLOQUIUM MORNING WORKSHOP**  
 "MUDDLE with Me: Celebrating the Mess Before the Magic," presented by Taylor Brown and Rebecca Parker.  
 Check out the conference program here: http://ctsdh.org/dhcs2018/
 
