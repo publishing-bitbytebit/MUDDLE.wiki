@@ -1,4 +1,5 @@
 # Signs in the Neighborhood 
+_by Rebecca J. Parker - @rjp43_
 
 ## < Section Title > Connecting Threads.
 Waiting for a web of these knowledge sites, sticky spots.  
