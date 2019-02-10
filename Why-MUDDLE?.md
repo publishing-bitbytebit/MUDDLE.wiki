@@ -2,53 +2,53 @@
 _by Rebecca J. Parker - @rjp43_
 
 ## < Section Title > Connecting Threads.
-Waiting for a web of these knowledge sites, sticky spots.  
-It makes one w[a][o]nder; Where did the spiders go? `cite: LeTriec[s]e`[:scroll:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Gmail%20-%20Fwd_%20For%20the%20Muddle.pdf)  
+`L1:` Waiting for a web of these knowledge sites, sticky spots.  
+`L2:` It makes one w[a][o]nder; Where did the spiders go? `cite: LeTriec[s]e`[:scroll:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Gmail%20-%20Fwd_%20For%20the%20Muddle.pdf)  
 Certainly never staying just where they (grow) `[correct to grew]`.   
   
-An [animal farm's](https://en.wikipedia.org/wiki/Animal_Farm) perspective spans too far for one farmer to sow `cite: Tay`:mega:,  
-but [CHARLOTTE](https://en.wikipedia.org/wiki/Charlotte%27s_Web) knows the benefit of a spider's view.  
-(Outward looking in) `[reverse]`: Node to node, hooking lines, edge to edge.  
-Misunderstood when looked upon with haste   
+`L3:` An [animal farm's](https://en.wikipedia.org/wiki/Animal_Farm) perspective spans too far for one farmer to sow `cite: Tay`:mega:,  
+`L4:` but [CHARLOTTE](https://en.wikipedia.org/wiki/Charlotte%27s_Web) knows the benefit of a spider's view.  
+`L5:` (Outward looking in) `[reverse]`: Node to node, hooking lines, edge to edge.  
+`L6:` Misunderstood when looked upon with haste   
 `cite: newtFire Introduction to Network Analysis` [:milky_way:](http://ebeshero.github.io/thalaba/cytosc.html).    
-Because It takes time to get used to the quirks of this daily race.  
+`L7:` Because It takes time to get used to the quirks of this daily race.  
   
-Lifes `[autocorrect v to f]`   
+`L8:` Lifes `[autocorrect v to f]`   
 _**NO, I mean LIFES**_   
 exist in their singularity but also in an inevitable solidarity. 
 
-More narratives mean[s] `[as in averages]` more faces `cite: historical evidence`[:iphone:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Notes_181108_213158_4f6.pdf)   
+`L9:` More narratives mean[s] `[as in averages]` more faces `cite: historical evidence`[:iphone:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Notes_181108_213158_4f6.pdf)   
 `cite: Julia Rose - ethical representations of histories starting with empathy. Defined in 3 parts - Faces, Historical Evidence, Narratives`[:orange_book:](http://interpretingdifficulthistory.com/).  
   
-[Digital [h][H]umanities remain[s] unanimously re-definable](https://whatisdigitalhumanities.com/)  
-[THEN][until][WHEN] we restructure the question `[use active voice]` from what it is   
+`L10:` [Digital [h][H]umanities remain[s] unanimously re-definable](https://whatisdigitalhumanities.com/)  
+`L11:` [THEN][until][WHEN] we restructure the question `[use active voice]` from what it is   
 to who? and where? and how? And when?  
   
-A steadfast retort:   
-> **WE THE PEOPLE must unequivocally answer such inquiries with the commitment and habituation of collaborative and accessible spaces. We see this as a digital humanitarian occupation of our COLLECTIVE knowledge and shared memory.**
+`L12:` A steadfast retort:   
+`L13:` > **WE THE PEOPLE must unequivocally answer such inquiries with the commitment and habituation of collaborative and accessible spaces. We see this as a digital humanitarian occupation of our COLLECTIVE knowledge and shared memory.**
   
-What more could a single spider hope for when building its network of sticky no[d][t]es.  
-These tethered knots need not untie.
+`L14:` What more could a single spider hope for when building its network of sticky no[d][t]es.  
+`L15:` These tethered knots need not untie.
 
-A point of many intersections defines a pattern. THUS, algorithmically weighted in this analysis.  
-Because we can't expect to see the network outside looking in:  
+`L16:` A point of many intersections defines a pattern. THUS, algorithmically weighted in this analysis.  
+`L17:` Because we can't expect to see the network outside looking in:  
 a refusal to let function form `[reverse]` WITHIN.  
 
-Landing among the stars can't be enough, aim beyond the moon `[the sun]`.  
-A telescope aids the journey to such depths.  
-HOLDFAST when TECHNOLOGY serves DISCOVERY.  
+`L18:` Landing among the stars can't be enough, aim beyond the moon `[the sun]`.  
+`L19:` A telescope aids the journey to such depths.  
+`L20:` HOLDFAST when TECHNOLOGY serves DISCOVERY.  
   
-And [R[hy][i]mes of ancient mariners](https://www.poetryfoundation.org/poems/43997/the-rime-of-the-ancient-mariner-text-of-1834) hark a similar tune.  
-Pitched to the right cloud, waves turn to rain and it's foolish how quick we blame our ODDS when it could be quantifiably readable.  
+`L21:` And [R[hy][i]mes of ancient mariners](https://www.poetryfoundation.org/poems/43997/the-rime-of-the-ancient-mariner-text-of-1834) hark a similar tune.  
+`L22:` Pitched to the right cloud, waves turn to rain and it's foolish how quick we blame our ODDS when it could be quantifiably readable.  
  
-With a way to measure and record the cartographer has no bounds building knowledge that CONNECTS US ALL.  
-AND in a world where the ship is commissioned, but the cargo is our data -- we must be pirates.  
-The kind that question wavy lines of pirate lives, sins and [Vine](https://vine.co/) `[deceased due to deprecated data]`, 
+`L23:` With a way to measure and record the cartographer has no bounds building knowledge that CONNECTS US ALL.  
+`L24:` AND in a world where the ship is commissioned, but the cargo is our data -- we must be pirates.  
+`L25:` The kind that question wavy lines of pirate lives, sins and [Vine](https://vine.co/) `[deceased due to deprecated data]`, 
  
-with that much booty on the line.  
+`L26:` with that much booty on the line.  
   
-[Spiders clinging to waterspouts spark bouts of silliness](https://www.youtube.com/watch?v=w_lCi8U49mY) for good reason.  
-Nature has better form `cite: Tay`:mega:.  
+`L27:` [Spiders clinging to waterspouts spark bouts of silliness](https://www.youtube.com/watch?v=w_lCi8U49mY) for good reason.  
+`L28:` Nature has better form `cite: Tay`:mega:.  
 
 ## < Section Title >  Poster Printing: Polluted Pains
 
