@@ -19,7 +19,7 @@ _**NO, I mean LIFES**_
 exist in their singularity but also in an inevitable solidarity. 
 
 `L9:` More narratives mean[s] `[as in averages]` more faces `cite: historical evidence`[:iphone:](https://github.com/publishing-bitbytebit/MUDDLE/blob/master/Sandbox/neighBBoard/danaCalhoun_muddleInspo_reply_01.png)   
-`cite: Julia Rose [:orange_book:](http://interpretingdifficulthistory.com/).  
+`cite: Julia Rose`[:orange_book:](http://interpretingdifficulthistory.com/).  
   
 `L10:` [Digital [h][H]umanities remain[s] unanimously re-definable](https://whatisdigitalhumanities.com/)  
 `L11:` [THEN][until][WHEN] we restructure the question `[use active voice]` from what it is   
@@ -54,37 +54,38 @@ a refusal to let function form `[reverse]` WITHIN.
 
 ## < Section Title >  Poster Printing: Polluted Pains
 
-She t[aps][ypes] her digits on the cash register in a room labeled lab and we're suddenly made aware of the money that runs through institutional streams. 
+`L29:` She t[aps][ypes] her digits on the cash register in a room labeled lab and we're suddenly made aware of the money that runs through institutional streams. 
 
-No matter the banks, when upstream is muddled with pollution we know not to drink the water, but who will question the SOURCE and read the warnings to those too young, too poor, or too weak? 
+`L30:` No matter the banks, when upstream is muddled with pollution we know not to drink the water, but who will question the SOURCE and read the warnings to those too young, too poor, or too weak? 
 
-Why do paper jams and [hanging chads](https://en.wikipedia.org/wiki/Chad_(paper)) fight our input - introducing errors?  Faults in our technology - no matter the medium - broken branches or fallen trees. We're so quick to blame the storm.
+`L31:` Why do paper jams and [hanging chads](https://en.wikipedia.org/wiki/Chad_(paper)) fight our input - introducing errors?  Faults in our technology - no matter the medium - broken branches or fallen trees. We're so quick to blame the storm.
 
-A game of [monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) clear as day - when the [greenbacks](https://en.wikipedia.org/wiki/Greenback_Party) hit the bank[s],  
+`L32:` A game of [monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) clear as day - when the [greenbacks](https://en.wikipedia.org/wiki/Greenback_Party) hit the bank[s],  
 we're off to the cutting board.
 [:scissors:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/PosterCutting.jpg)
 
-Data leaves a [trail of tears](https://en.wikipedia.org/wiki/Trail_of_Tears) and blood muddled into one,  
+`L33:` Data leaves a [trail of tears](https://en.wikipedia.org/wiki/Trail_of_Tears) and blood muddled into one,  
 but only if you look away when they go to slice.  
 
-Tuning in we see the destruction `[production]` of a tsunami.  
-NATURE self-corrects and therefore cannot be blamed `[shamed]` for her revisions.   
-Have we ever cared to consider her process whilst watching with critical eyes not of analysis but of judgement? Shouldn't we learn from past processes?  
+`L34:` Tuning in we see the destruction `[production]` of a tsunami.  
+`L35:` NATURE self-corrects and therefore cannot be blamed `[shamed]` for her revisions.   
+`L36:` Have we ever cared to consider her process whilst watching with critical eyes not of analysis but of judgement?  `L37:` Shouldn't we learn from past processes?  
   
-Leaves at the door, on tiled floors and found amongst the jackets and the shoes, are summertime footprints in the sand and snowy boot so[u]l[e]s found the morning after a [silent night](https://en.wikipedia.org/wiki/Silent_Night).  
-Evidence of witnesses, not each singularly, but as a collective.  
-Not just the faces but the eyes, and hands, mouths, and ears   
+`L38:` Leaves at the door, on tiled floors and found amongst the jackets and the shoes, are summertime footprints in the sand and snowy boot so[u]l[e]s found the morning after a [silent night](https://en.wikipedia.org/wiki/Silent_Night).  
+`L39:` Evidence of witnesses, not each singularly, but as a collective.  
+`L40:` Not just the faces but the eyes, and hands, mouths, and ears   
 consuming sno-balls[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png) and rays of sunshine.   
   
-_**That's the backyard I wanna be in.**_  
+`L41:` _**That's the backyard I wanna be in.**_  
   
-Where data points to nature and she nurtures our pathways with the creations of each other.  
-`[Iterations]` Spilt coffee[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains but spilled milk spoils.  
-Embracing the spots on this tablecloth means making mistakes but seeing the [happy accidents](https://en.wikipedia.org/wiki/Bob_Ross) as lessons grounded `[beans]` in evidence  
+`L42:` Where data points to nature and she nurtures our pathways with the creations `[in iterations]` of each other.   
+`L43:` Spilt coffee[:coffee:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/Mug.png) stains, but spilled milk spoils.   
+`L44:` Embracing the spots on this tablecloth means making mistakes but seeing the [happy accidents](https://en.wikipedia.org/wiki/Bob_Ross) as lessons grounded `[beans]` in evidence  
 past and present.   
-Mother nature knows the trick to redding up any mess  
+`L45:` Mother nature knows the trick to redding up any mess  
 `[Pittsburghese - to redd up is to tidy up]`. 
 
 ## IN CONCLUSION < _**that's a terrible way to end a paper**_ `[good thing this is a poem.]`
 
-When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`.  Form and function hand in hand with creative vision. That's the ticket!
+`L46:` When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`.   
+`L47:` Form and function hand in hand with creative vision. "That's the ticket!"['Cite: Hobo Johnson`:notes:](https://www.youtube.com/watch?v=fB5dyNMNdT8)    
