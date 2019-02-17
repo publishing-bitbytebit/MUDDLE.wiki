@@ -1,6 +1,6 @@
 # Signs in the Neighborhood 
-_by [Rebecca J. Parker](https://twitter.com/bcpkr396) - @rjp43_  
-_edited by [Taylor-Cate Brown](https://twitter.com/AdventScholar) - @taylor-cate_  
+_by [Rebecca J. Parker](https://twitter.com/bcpkr396) - [@rjp43](https://github.com/RJP43)_  
+_edited by [Taylor-Cate Brown](https://twitter.com/AdventScholar) - [@taylorcate](https://github.com/taylorcate)_  
 
 ## < Section Title > Connecting Threads.
 `L1:` Waiting for a web of these knowledge sites, sticky spots.  
