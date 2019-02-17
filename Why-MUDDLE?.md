@@ -1,25 +1,26 @@
 # Signs in the Neighborhood 
-_by [Rebecca J. Parker](https://twitter.com/bcpkr396) - @rjp43_
+_by [Rebecca J. Parker](https://twitter.com/bcpkr396) - @rjp43_  
+_edited by [Taylor-Cate Brown](https://twitter.com/AdventScholar) - @taylor-cate_  
 
 ## < Section Title > Connecting Threads.
 `L1:` Waiting for a web of these knowledge sites, sticky spots.  
 `L2:` It makes one w[a][o]nder; 
-`L3:` Where did the spiders go? `cite: LeTriec[s]e`[:scroll:](https://github.com/publishing-bitbytebit/MUDDLE.git/blob/master/Sandbox/neighBBoard/danaCalhoun_muddleInspo.png)  
+`L3:` Where did the spiders go? [`cite: LeTriece` :scroll:](https://github.com/publishing-bitbytebit/MUDDLE.git/blob/master/Sandbox/neighBBoard/danaCalhoun_muddleInspo.png)  
 Certainly never staying just where they (grow) `[correct to grew]`.   
   
 `L3:` An [animal farm's](https://en.wikipedia.org/wiki/Animal_Farm) perspective spans too far for one farmer to sow `cite: Tay`:mega:,  
 `L4:` but [CHARLOTTE](https://en.wikipedia.org/wiki/Charlotte%27s_Web) knows the benefit of a spider's view.  
 `L5:` (Outward looking in) `[reverse]`: Node to node, hooking lines, edge to edge.  
 `L6:` Misunderstood when looked upon with haste   
-`cite: newtFire Introduction to Network Analysis` [:milky_way:](http://ebeshero.github.io/thalaba/cytosc.html).    
+[`cite: newtFire Introduction to Network Analysis` :milky_way:](http://ebeshero.github.io/thalaba/cytosc.html).    
 `L7:` Because It takes time to get used to the quirks of this daily race.  
   
 `L8:` Lifes `[autocorrect v to f]`   
 _**NO, I mean LIFES**_   
 exist in their singularity but also in an inevitable solidarity. 
 
-`L9:` More narratives mean[s] `[as in averages]` more faces `cite: historical evidence`[:iphone:](https://github.com/publishing-bitbytebit/MUDDLE/blob/master/Sandbox/neighBBoard/danaCalhoun_muddleInspo_reply_01.png)   
-`cite: Julia Rose`[:orange_book:](http://interpretingdifficulthistory.com/).  
+`L9:` More narratives mean[s] `[as in averages]` more faces [`cite: historical evidence` :iphone:](https://github.com/publishing-bitbytebit/MUDDLE/blob/master/Sandbox/neighBBoard/danaCalhoun_muddleInspo_reply_01.png)   
+[`cite: Julia Rose` :orange_book:](http://interpretingdifficulthistory.com/).  
   
 `L10:` [Digital [h][H]umanities remain[s] unanimously re-definable](https://whatisdigitalhumanities.com/)  
 `L11:` [THEN][until][WHEN] we restructure the question `[use active voice]` from what it is   
@@ -32,7 +33,7 @@ to who? and where? and how? And when?
 `L14:` What more could a single spider hope for when building its network of sticky no[d][t]es.  
 `L15:` These tethered knots need not untie.
 
-`L16:` A point of many intersections defines a pattern. THUS, algorithmically weighted in this analysis.  
+`L16:` A point of many intersections defines a pattern. THUS, "algorithmically" weighted in this analysis.  
 `L17:` Because we can't expect to see the network outside looking in:  
 a refusal to let function form `[reverse]` WITHIN.  
 
@@ -61,8 +62,7 @@ a refusal to let function form `[reverse]` WITHIN.
 `L31:` Why do paper jams and [hanging chads](https://en.wikipedia.org/wiki/Chad_(paper)) fight our input - introducing errors?  Faults in our technology - no matter the medium - broken branches or fallen trees. We're so quick to blame the storm.
 
 `L32:` A game of [monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) clear as day - when the [greenbacks](https://en.wikipedia.org/wiki/Greenback_Party) hit the bank[s],  
-we're off to the cutting board.
-[:scissors:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/PosterCutting.jpg)
+we're off to the [cutting board. :scissors:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/PosterCutting.jpg)
 
 `L33:` Data leaves a [trail of tears](https://en.wikipedia.org/wiki/Trail_of_Tears) and blood muddled into one,  
 but only if you look away when they go to slice.  
@@ -74,7 +74,7 @@ but only if you look away when they go to slice.
 `L38:` Leaves at the door, on tiled floors and found amongst the jackets and the shoes, are summertime footprints in the sand and snowy boot so[u]l[e]s found the morning after a [silent night](https://en.wikipedia.org/wiki/Silent_Night).  
 `L39:` Evidence of witnesses, not each singularly, but as a collective.  
 `L40:` Not just the faces but the eyes, and hands, mouths, and ears   
-consuming sno-balls[:snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png) and rays of sunshine.   
+consuming [sno-balls :snowflake:](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/InHouse/HostessSnacc_6-11_texture.png) and rays of sunshine.   
   
 `L41:` _**That's the backyard I wanna be in.**_  
   
@@ -88,4 +88,5 @@ past and present.
 ## IN CONCLUSION < _**that's a terrible way to end a paper**_ `[good thing this is a poem.]`
 
 `L46:` When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`.   
-`L47:` Form and function hand in hand with creative vision. "That's the ticket!"['Cite: Hobo Johnson`:notes:](https://www.youtube.com/watch?v=fB5dyNMNdT8)    
+`L47:` Form and function hand in hand with creative vision.  
+"That's the ticket!" - [`cite: Hobo Johnson` :notes:](https://www.youtube.com/watch?v=fB5dyNMNdT8)    
