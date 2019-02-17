@@ -1,9 +1,10 @@
 # Signs in the Neighborhood 
-_by Rebecca J. Parker - @rjp43_
+_by [Rebecca J. Parker](https://twitter.com/bcpkr396) - @rjp43_
 
 ## < Section Title > Connecting Threads.
 `L1:` Waiting for a web of these knowledge sites, sticky spots.  
-`L2:` It makes one w[a][o]nder; Where did the spiders go? `cite: LeTriec[s]e`[:scroll:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Gmail%20-%20Fwd_%20For%20the%20Muddle.pdf)  
+`L2:` It makes one w[a][o]nder; 
+`L3:` Where did the spiders go? `cite: LeTriec[s]e`[:scroll:](https://github.com/publishing-bitbytebit/MUDDLE.git/blob/master/Sandbox/neighBBoard/danaCalhoun_muddleInspo.png)  
 Certainly never staying just where they (grow) `[correct to grew]`.   
   
 `L3:` An [animal farm's](https://en.wikipedia.org/wiki/Animal_Farm) perspective spans too far for one farmer to sow `cite: Tay`:mega:,  
@@ -17,15 +18,16 @@ Certainly never staying just where they (grow) `[correct to grew]`.
 _**NO, I mean LIFES**_   
 exist in their singularity but also in an inevitable solidarity. 
 
-`L9:` More narratives mean[s] `[as in averages]` more faces `cite: historical evidence`[:iphone:](https://github.com/taylorcate/MUDDLE/blob/master/Sandbox/neighBBoard/Notes_181108_213158_4f6.pdf)   
-`cite: Julia Rose - ethical representations of histories starting with empathy. Defined in 3 parts - Faces, Historical Evidence, Narratives`[:orange_book:](http://interpretingdifficulthistory.com/).  
+`L9:` More narratives mean[s] `[as in averages]` more faces `cite: historical evidence`[:iphone:](https://github.com/publishing-bitbytebit/MUDDLE/blob/master/Sandbox/neighBBoard/danaCalhoun_muddleInspo_reply_01.png)   
+`cite: Julia Rose [:orange_book:](http://interpretingdifficulthistory.com/).  
   
 `L10:` [Digital [h][H]umanities remain[s] unanimously re-definable](https://whatisdigitalhumanities.com/)  
 `L11:` [THEN][until][WHEN] we restructure the question `[use active voice]` from what it is   
 to who? and where? and how? And when?  
   
 `L12:` A steadfast retort:   
-`L13:` > **WE THE PEOPLE must unequivocally answer such inquiries with the commitment and habituation of collaborative and accessible spaces. We see this as a digital humanitarian occupation of our COLLECTIVE knowledge and shared memory.**
+`L13:`  
+  > **WE THE PEOPLE must unequivocally answer such inquiries with the commitment and habituation of collaborative and accessible spaces. We see this as a digital humanitarian occupation of our COLLECTIVE knowledge and shared memory.**
   
 `L14:` What more could a single spider hope for when building its network of sticky no[d][t]es.  
 `L15:` These tethered knots need not untie.
