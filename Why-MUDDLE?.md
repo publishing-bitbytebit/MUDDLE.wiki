@@ -88,5 +88,5 @@ past and present.
 ## IN CONCLUSION < _**that's a terrible way to end a paper**_ `[good thing this is a poem.]`
 
 `L46:` When everyone is given access, held accountable, and given opportunity as well as encouraged to create, we will finally live in the networks of symbiosis, that we have idealized `[and realized]` over and over again in many past mediums `[and media]`.   
-`L47:` Form and function hand in hand with creative vision.  
+`L47:` Form and function hand in hand with creative vision:    
 "That's the ticket!" - [`cite: Hobo Johnson` :notes:](https://www.youtube.com/watch?v=fB5dyNMNdT8)    
