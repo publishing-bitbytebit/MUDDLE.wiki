@@ -4,8 +4,8 @@ _edited by [Taylor-Cate Brown](https://twitter.com/AdventScholar) - [@taylorcate
 
 ## < Section Title > Connecting Threads.
 `L1:` Waiting for a web of these knowledge sites, sticky spots.  
-`L2:` It makes one w[a][o]nder; 
-`L3:` Where did the spiders go? [`cite: an evening w/ LeTriece` :scroll:](https://github.com/publishing-bitbytebit/MUDDLE/blob/master/Sandbox/neighBBoard/danaCalhoun_muddleInspo.png)  
+It makes one w[a][o]nder;  
+`L2:` Where did the spiders go? [`cite: an evening w/ LeTriece` :scroll:](https://github.com/publishing-bitbytebit/MUDDLE/blob/master/Sandbox/neighBBoard/danaCalhoun_muddleInspo.png)   
 Certainly never staying just where they (grow) `[correct to grew]`.   
   
 `L3:` An [animal farm's](https://en.wikipedia.org/wiki/Animal_Farm) perspective spans too far for one farmer to sow `cite: Tay`:mega:,  
