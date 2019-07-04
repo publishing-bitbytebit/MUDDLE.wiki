@@ -27,3 +27,5 @@ Check out the THATcamp schedule here: http://ahamla.thatcamp.org/schedule/
 
 **March 29th, 2019: 1:30-3:00 PM - [CTSDH FELLOW WORKSHOP](https://www.luc.edu/ctsdh/)**  
 "[MUDDLE with Me: Using a Digital-Periodical Framework to Facilitate Meaningful Connections](http://bit.ly/MWM_WS)," presented by Taylor Brown. 
+
+**July 4th, 2019 - [@muddle_mag `F{irst][inal][orever` Issue](https://github.com/publishing-bitbytebit/MUDDLE/issues/33)** 
