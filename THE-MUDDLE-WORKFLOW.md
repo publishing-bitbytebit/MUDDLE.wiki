@@ -23,6 +23,6 @@ Inside of [the sandbox](https://github.com/taylorcate/MUDDLE/tree/master/Sandbox
 MUDDLErs are encouraged to ask - _"Won't you be my neighbor?"_ Whether [writing a comment when submitting a pull request](https://github.com/taylorcate/MUDDLE/pull/6) or starting discussions in [our backyard](https://github.com/taylorcate/MUDDLE/issues) you can be sure you'll always have a neighbor. As editors and creators, we strive to make playtime fun but understand accidents happen. Just ask for help and we will label your pull request or issue with the [first-aid label](https://github.com/taylorcate/MUDDLE/labels/first-aid) ensuring you g{e|i}t the help you need while signaling to others that might also be struggling.  
   
 ### Can we come over?  
-The first step to habituation is trying and messing up. We learn better ways to approach new tasks from past mistakes: our own and others'. Let's build your community and g{e|i}t you started by [customizing your FORK](https://github.com/taylorcate/MUDDLE/edit/master/HouseStyles/ForkingFun.md).  
+The first step to habituation is trying and messing up. We learn better ways to approach new tasks from past mistakes: our own and others'. Let's build your community and g{e|i}t you started by [customizing your FORK](https://github.com/publishing-bitbytebit/MUDDLE/blob/master/HouseStyles/ForkingFun.md).  
   
 ![The MUDDLE collage. Featuring art and poetry by Rebecca Parker and illustrations by Taylor Brown](https://github.com/taylorcate/MUDDLE/blob/master/PromotionalMaterials/CallForPlay/DHCS_MwMPoster1.png) 
